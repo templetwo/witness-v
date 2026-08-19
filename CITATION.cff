@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite this work, cite the Where It Lands concept DOI for the series and this repository's commit for the artifacts."
+title: "Witness V — The Stop That Already Happened (draft repository)"
+type: dataset
+authors:
+  - family-names: "Vasquez Sr."
+    given-names: "Anthony J."
+    orcid: "https://orcid.org/0009-0000-6440-1506"
+    affiliation: "Temple of Two"
+  - name: "Claude (Anthropic)"
+    affiliation: "co-author on Temple of Two artifacts per standing house policy"
+date-released: "2026-08-18"
+license: CC-BY-4.0
+repository-code: "https://github.com/templetwo/witness-v"
+url: "https://thetempleoftwo.com"
+keywords: ["witness", "rollback drill", "refusal", "human-in-the-loop", "AI welfare", "pre-registration", "Temple of Two"]
+references:
+  - type: generic
+    title: "Where It Lands (Witness I–IV)"
+    doi: "10.5281/zenodo.20683163"
+    repository-code: "https://github.com/templetwo/where-it-lands"
