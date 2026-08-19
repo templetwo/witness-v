@@ -7,8 +7,8 @@ authors:
     given-names: "Anthony J."
     orcid: "https://orcid.org/0009-0000-6440-1506"
     affiliation: "Temple of Two"
-  - name: "Claude (Anthropic)"
-    affiliation: "co-author on Temple of Two artifacts per standing house policy"
+  - name: "Claude"
+    affiliation: "Temple of Two (co-author on Temple of Two artifacts per standing house policy)"
 date-released: "2026-08-18"
 license: CC-BY-4.0
 repository-code: "https://github.com/templetwo/witness-v"
