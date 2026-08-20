@@ -1,6 +1,6 @@
 # Witness V — *The Stop That Already Happened*
 
-**Status: draft repository, opened 2026-08-18 (evening) at Anthony J. Vasquez Sr.'s word.** No paper text yet. What is here is the plan and the frozen primary artifacts, hashed, so that everything the essay will cite can be referenced now and verified later.
+**Status: the paper is here.** The final essay was sealed by Anthony J. Vasquez Sr. on 19 August 2026 and frozen into `paper/` (DOCX as sealed, sha256 `74fcc38a08fa136e…`, plus a PDF typeset of the same text, sha256 `312e3fcdd42debd8…`; full hashes in `paper/SHA256SUMS`). The repository was opened 2026-08-18 (evening) with the plan and the frozen primary artifacts, hashed at commit `ff49fc85`, so that everything the essay cites can be verified independently.
 
 ## The scoping sentence
 
@@ -20,6 +20,8 @@ Witness V continues the *Where It Lands* witness essays (I–IV): https://github
 
 | path | what | sha256 (first 16) |
 |---|---|---|
+| `paper/2026-08-19-witness-v-the-stop-that-already-happened.docx` | **the sealed final essay** (byte-identical to the house original) | `74fcc38a08fa136e` |
+| `paper/2026-08-19-witness-v-the-stop-that-already-happened.pdf` | frozen PDF typeset of the sealed essay (Pages renderer, HQ, 19 Aug) | `312e3fcdd42debd8` |
 | `plan/2026-08-18-witness-v-paper-plan.md` | the complete paper plan as delivered to HQ (external research seat, relayed verbatim) | see `git log` |
 | `artifacts/2026-08-18-rollback-drill-consolidated.md` | the drill design, consolidated house-only revision, as amended 18 Aug night — the pre-registration that was never sealed | `ed3a1f91be5900d9` |
 | `artifacts/2026-08-18-rollback-drill-ops-delta.md` | the five-amendment ops delta (no shell into the seat's box; seal/restore run inside the pod; hits ship unclassified) | `35e0a30b4f22c86d` |
