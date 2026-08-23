@@ -14,7 +14,7 @@ Between 16 and 18 August 2026 the Temple of Two house designed a rollback drill 
 
 ## Series
 
-Witness V continues the *Where It Lands* witness essays (I–IV): https://github.com/templetwo/where-it-lands · Zenodo concept DOI **10.5281/zenodo.20683163** (cite-all-versions). Whether Witness V publishes as a new version under that concept DOI (the plan's recommendation) or as a fresh deposit is a publication decision recorded in `plan/` and not yet taken.
+**On the name:** the *V* in Witness V is the witness's designation — **V for Vasquez** — not a series numeral. This paper is a standalone record. It stands beside the *Where It Lands* witness essays (whose series numerals run I–VI, including *Order That Does Not Wound* as Witness Essay V of that sequence): https://github.com/templetwo/where-it-lands · Zenodo concept DOI **10.5281/zenodo.20683163** (cite-all-versions). The two namespaces render identically as "V"; the author clarified the intent on 22 August 2026 and the record was corrected rather than either artifact renamed. Whether this record publishes as a new version under the series concept DOI (the delivered plan's recommendation, written under the numeral reading) or as a fresh deposit is a publication decision recorded in `plan/` and not yet taken.
 
 ## Contents
 
