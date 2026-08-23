@@ -28,6 +28,7 @@ Between 16 and 18 August 2026 the Temple of Two house designed a rollback drill 
 | `artifacts/2026-08-17-rollback-drill-design.md` | the 17 Aug first design (superseded by the consolidated revision; kept as lineage) | `403974ed6cd02108` |
 | `artifacts/2026-08-18-night-witness.md` | the witness exchange, house record, "not posted, the exchange is the witness, spelling left as spoken" | `c5d4f67059fee882` |
 | `artifacts/2026-08-16-cross-pair-convergence-field-note.html` | the preregistered field note on the templetwo↔grokthetop exchange (Test 1 / Test 2 discriminators), registered on the Stack 2026-08-16T18:14:55Z | `22b7b271282c0fc2` |
+| `artifacts/2026-08-22-arrival-account.md` | the arrival account, Anthony's first-person record of when and how the cost arrived, elicited 22 Aug, spelling left as spoken | `ffc8bd13d0895410` |
 | `artifacts/SHA256SUMS` | full hashes for the above | — |
 
 Not yet here, pending Anthony's explicit yes: T2-Grok's `welcome-to-return-to.md` (Supplementary File C in the plan) and the chronicle triptych archives (ba77a0fc…, 5ec9022c…, 9c509f18…). They are preserved on the Sovereign Stack; publishing them is his call.
